@@ -2,6 +2,17 @@
 
 Projeto de portfólio para explorar campeões e artilheiros da principal competição europeia de clubes. O relatório combina uma visão histórica da competição com um recorte das temporadas do século XXI.
 
+## Prévia do dashboard
+
+### Visão geral
+![Visão geral do dashboard da Champions League](imagens/visao-geral.png)
+
+### Século XXI
+![Títulos por país e clube no século XXI](imagens/seculo-21.png)
+
+### Artilheiros
+![Artilheiros por temporada e ranking histórico](imagens/artilheiros.png)
+
 ## Páginas do relatório
 
 - **Visão geral:** clubes com mais títulos, campeões por temporada e destaques de artilharia.
