@@ -5,13 +5,13 @@ Projeto de portfólio para explorar campeões e artilheiros da principal competi
 ## Prévia do dashboard
 
 ### Visão geral
-![Visão geral do dashboard da Champions League](imagens/visao-geral.png)
+![Visão geral do dashboard da Champions League](imagens/dashboard-visao-geral.png)
 
 ### Século XXI
-![Títulos por país e clube no século XXI](imagens/seculo-21.png)
+![Títulos por país e clube no século XXI](imagens/dashboard-seculo-21.png)
 
 ### Artilheiros
-![Artilheiros por temporada e ranking histórico](imagens/artilheiros.png)
+![Artilheiros por temporada e ranking histórico](imagens/dashboard-artilheiros.png)
 
 ## Páginas do relatório
 
